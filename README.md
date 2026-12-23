@@ -6,7 +6,7 @@
 ## 쓰는 방법 두 가지
 
 - **웹 화면**: https://junyoung582.github.io/snu-thesisatlas/ 에서 바로 씁니다. 설치와 로그인이 필요 없습니다.
-- **ChatGPT Edu 스킬**: `skill/snu-thesis-finder.zip`을 받아 ChatGPT Edu 대화에 붙이고 Plugin Creator로 플러그인을 만듭니다. 새 대화에서 그 플러그인을 고르고 주제를 말하면 학술 용어로 바꿔 찾고, 초록을 읽어 대상·방법·결과로 정리한 뒤, 답에 적은 논문과 인용문이 원자료와 맞는지 검사하고 보여 줍니다.
+- **ChatGPT Edu 플러그인**: 서울대 ChatGPT Edu 계정으로 https://chatgpt.com/plugins/Plugin_8c33081843c481c29e3cce1b9b500a17 을 엽니다. 직접 만들려면 `skill/snu-thesis-finder.zip`을 받아 대화에 붙이고 Plugin Creator로 플러그인을 만듭니다. 새 대화에서 플러그인을 고르고 주제를 말하면 학술 용어로 바꿔 찾고, 초록을 읽어 대상·방법·결과로 정리한 뒤, 답에 적은 논문과 인용문이 원자료와 맞는지 검사하고 보여 줍니다.
 
 ## 폴더
 
